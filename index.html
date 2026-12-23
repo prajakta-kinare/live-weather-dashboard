@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Live Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Weather Dashboard</h1>
+
+        <p class="subtitle">
+            Check Live Weather Around the World
+        </p>
+
+        <!-- Search Section -->
+
+        <form id="form">
+
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter city name..."
+                autocomplete="off"
+            >
+
+            <button type="submit" id="searchBtn">
+                Search
+            </button>
+
+        </form>
+
+        <!-- Status Message -->
+
+        <p id="status" aria-live="polite"></p>
+
+        <!-- Current Weather -->
+
+        <section id="currentWeather" class="weather-card" hidden>
+
+            <h2 id="location"></h2>
+
+            <div id="currentIcon" class="weather-icon"></div>
+
+            <h1 id="temperature"></h1>
+
+            <p id="condition"></p>
+
+        </section>
+
+        <!-- Five Day Forecast -->
+
+        <section id="forecastSection" hidden>
+
+            <h2>5-Day Weather Forecast</h2>
+
+            <div id="forecast" class="forecast-container"></div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
